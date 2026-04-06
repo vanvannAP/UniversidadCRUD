@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OU</title> <!--Orientación Universitaria-->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="/img/logo_OU.png">
+</head>
+<body>
+
+
+  <!-- Header -->
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="logo">
+        <div class="logo-icon"> <img src="/img/logo_OU_B.png" alt="logo-web"></div>
+        <div class="logo-text">
+          <span>Orientación Universitaria</span>
+        </div>
+      </div>
+      <h1>Encuentra la carrera<br>que transformará tu vida.</h1>
+      <p>Explora distintas universidades y descubre carreras de tu interés.</p>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- Beneficios de la Web -->
+    <section class="beneficios">
+      <div class="container">
+        <h2>¿Qué es OU?</h2>
+        <p>
+          <strong>OU (Orientación Universitaria)</strong> es una plataforma diseñada para ayudarte a descubrir, entender y elegir la carrera universitaria que mejor se adapta a ti. 
+          Aquí encontrarás información clara, comparativa y actualizada sobre las distintas áreas académicas que ofrecen instituciones como <strong>ULAH</strong> y <strong>UCIN</strong>, 
+          cada una con enfoques únicos: desde la creatividad y las humanidades, hasta la lógica y la tecnología.
+          Elegir una carrera no es solo decidir qué estudiar, es definir el rumbo de tu vida profesional. 
+          Por eso, OU te acompaña en ese proceso con herramientas de orientación, perfiles de programas, y recursos que te ayudarán a tomar decisiones informadas y alineadas con tus intereses, talentos y aspiraciones.
+        </p>
+        <br><br>
+        <h2>¿Por qué es importante elegir bien?</h2>
+        <p>
+          La universidad es mucho más que un título: es el espacio donde se forma tu pensamiento, tus habilidades y tu visión del mundo. 
+          Elegir una carrera afín a tu personalidad y tus metas te permite:
+        </p>
+        <br>
+        <ul><strong>
+          <li>Desarrollarte con mayor motivación y propósito</li>
+          <li>Aprovechar mejor tus capacidades</li>
+          <li>Conectar con personas que comparten tus intereses</li>
+          <li>Abrir puertas a oportunidades profesionales que realmente te entusiasmen</li>
+        </ul></strong>
+        <br>
+        <p>En <strong>OU</strong> creemos que cada estudiante merece encontrar su lugar, su vocación y su camino. 
+          Ya sea que te atraiga el arte, la ciencia, la comunicación o la ingeniería, aquí encontrarás orientación para dar ese primer paso con confianza
+        </p>
+        <div class="beneficios-grid" id="beneficiosGrid"></div>
+      </div>
+    </section>
+
+
+    <!-- Universidades -->
+    <section class="universidades">
+      <div class="container">
+        <h2>Universidades Destacadas</h2>
+        <div class="universidades-grid">
+          <div class="uni-card">
+            <div class="uni-icon"> <img src="/img/logo_ULAH .png" alt="logo-ulah"></div>
+            <h3>ULAH: Universidad de Letras, Artes y Humanidades</h3>
+            <p>Humanístico, creativo y social. Forma profesionales en comunicación, educación y cultura.</p>
+          </div>
+          <div class="uni-card">
+            <div class="uni-icon"><img src="/img/logo_UCIN.png" alt="logo-ucin"></div>
+            <h3>UCIN: Universidad de Ciencias, Ingeniería y Números</h3>
+            <p>Científico, tecnológico e innovador. Prepara para resolver problemas con precisión y datos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Carreras Letras -->
+    <section class="carreras letras" id="carrerasLetras">
+      <div class="container">
+        <h2>Carreras de <span class="gradient-red">ULAH</span></h2>
+        <div class="carreras-grid" id="letrasGrid"></div>
+      </div>
+    </section>
+
+
+    <!-- Carreras Ciencias -->
+    <section class="carreras ciencias" id="carrerasCiencias">
+      <div class="container">
+        <h2>Carreras de <span class="gradient-green">UCIN</span></h2>
+        <div class="carreras-grid" id="cienciasGrid"></div>
+      </div>
+    </section>
+
+
+    <!-- CRUD -->
+    <section class="crud-section" id="crud">
+      <div class="crud-cta">
+      <div class="container">
+        <h2>¿Ya encontraste tu carrera ideal?</h2>
+        <p>Regístrate en el formulario para gestionar tu interés.</p>
+      </div>
+    </div>
+      <div class="container">
+        <div class="crud-layout">
+          <form id="studentForm">
+            <h3>Nuevo registro</h3>
+            <div class="form-row">
+              <input type="text" id="nombre" placeholder="Nombre" required>
+              <input type="text" id="apellido" placeholder="Apellido" required>
+            </div>
+            <div class="form-row">
+              <input type="text" id="pais" placeholder="País" required>
+              <input type="number" id="edad" placeholder="Edad" min="14" max="99" required>
+            </div>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="tel" id="telefono" placeholder="Teléfono">
+            <select id="carrera" required>
+              <option value="">Seleccionar carrera</option>
+              <optgroup label="Letras">
+                <option>Lenguas Modernas</option><option>Psicología</option><option>Educación</option>
+                <option>Diseño Gráfico</option><option>Comunicación Social</option><option>Humanidades</option>
+              </optgroup>
+              <optgroup label="Ciencias">
+                <option>Ingeniería de Sistemas</option><option>Matemáticas Puras</option><option>Programación e IA</option>
+                <option>Física</option><option>Estadística y Datos</option><option>Tecnología e Innovación</option>
+              </optgroup>
+            </select>
+            <div class="form-buttons">
+              <button type="submit">Registrar</button>
+              <button type="button" id="cancelBtn" style="display:none">Cancelar</button>
+            </div>
+          </form>
+          <div class="table-wrapper">
+            <h3>Estudiantes registrados</h3>
+            <table id="studentTable">
+              <thead>
+                <tr><th>ID</th><th>Nombre</th><th>País/Edad</th><th>Carrera</th><th>Email</th><th>Acciones</th></tr>
+              </thead>
+              <tbody id="tableBody"></tbody>
+            </table>
+            <div id="emptyState" class="empty-state">No hay estudiantes registrados.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <span></span> PORCU · Proyecto Final
+        </div>
+        <div class="footer-copyright">UCATECI · Raysa Abreu Domínguez · Vanessa Almanzar Peña</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="dist/app.js"></script>
+</body>
+</html>
